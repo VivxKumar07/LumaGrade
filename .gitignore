@@ -1,0 +1,16 @@
+# Build artifacts
+*.obj
+*.res
+*.exe
+*.msi
+*.wixpdb
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.ini
+build/
+dist/
+__pycache__/
+.wix/
+*.pyc
